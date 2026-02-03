@@ -1,4 +1,4 @@
-module gitlab.nereides.weborama.com/wcm-project/lib-tools
+module github.com/DRVTiny/lib-tools
 
 go 1.22.4
 
